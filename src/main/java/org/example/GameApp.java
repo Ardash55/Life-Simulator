@@ -18,6 +18,7 @@ public class GameApp {
     public void menu() {
         System.out.println(gameTime.getMonth() + " месяц");
         System.out.println(gameTime.getYear() + " год");
+        System.out.println("Возраст персонажа - " + player.getAge());
 
         System.out.println("1. Следующий месяц");
         int choice = sc.nextInt();
@@ -28,6 +29,9 @@ public class GameApp {
     }
 
     public void plusMonth() {
-        gameTime.plusMounth();
+        gameTime.plusMonth();
+        if (gameTime.getMonth() == 1) {
+            player.plusAge();
+        }
     }
 }

@@ -21,7 +21,7 @@ public class GameTime {
         this.year ++;
     }
 
-    public void plusMounth() {
+    public void plusMonth() {
         if (this.getMonth() < 12) {
             this.month++;
         } else {

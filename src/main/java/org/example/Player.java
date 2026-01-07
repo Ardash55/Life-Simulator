@@ -30,4 +30,8 @@ public class Player {
     public void minusMoney(int amount) {
         this.money -= amount;
     }
+
+    public void plusAge() {
+        this.age++;
+    }
 }
