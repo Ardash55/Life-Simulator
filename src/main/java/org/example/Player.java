@@ -22,4 +22,12 @@ public class Player {
     public int getMoney() {
         return this.money;
     }
+
+    public void plusMoney(int amount) {
+        this.money += amount;
+    }
+
+    public void minusMoney(int amount) {
+        this.money -= amount;
+    }
 }
