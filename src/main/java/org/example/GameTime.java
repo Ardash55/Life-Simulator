@@ -16,4 +16,17 @@ public class GameTime {
     public int getYear() {
         return this.year;
     }
+
+    public void plusYear() {
+        this.year ++;
+    }
+
+    public void plusMounth() {
+        if (this.getMonth() < 12) {
+            this.month++;
+        } else {
+            this.plusYear();
+            this.month = 1;
+        }
+    }
 }
